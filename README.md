@@ -11,7 +11,7 @@
 
 ---
 
-Forward Deployed AI Engineer and co-founder at **Bentho**, and final-year **Data & AI Engineering** student at Universidad Santo Tomás Tunja (4.792/5.0 GPA, 100% scholarship, Premio Excelencia Tomasina 2025).
+Forward Deployed AI Engineer and co-founder at **Bentho** (`Jun 2026 – Present`), and **Data & AI Engineering** student at Universidad Santo Tomás Tunja (`Jan 2025 – Nov 2028`, 4.792/5.0 GPA, 100% scholarship, Premio Excelencia Tomasina 2025).
 
 I take ambiguous AI workflows from scoping to production: multi-tenant RAG pipelines, WhatsApp/Kommo CRM salesbots, automated evaluation harnesses, MCP servers, on-prem GPU orchestration (local inference, quantization, and fine-tuning), Windows/CLI developer tooling, and edge/signal AI hardware prototypes. Years of speedcubing — from 3×3 to Megaminx — shaped how I work: inspect the state, isolate repeating structure, and execute clean modular transitions.
 
@@ -22,10 +22,10 @@ I take ambiguous AI workflows from scoping to production: multi-tenant RAG pipel
 | Index | Domain | Focus |
 | :--- | :--- | :--- |
 | `S1` | **AI Agents & RAG** | Multi-tenant RAG, citation-verified extraction, evidence-grounded fact-checking, eval harnesses, MCP servers, WhatsApp & Kommo CRM bots |
-| `S2` | **Forward Deployed Engineering** | Leading delivery and deploying client AI workflows into production at **Bentho** |
-| `S3` | **Data & ML Pipelines** | Sales-optimization ML & LightGBM forecasting (**Proyecto Everwood**, 16-student team lead), NLP data pipelines (**MindTrack**), structured invoice OCR |
+| `S2` | **Forward Deployed Engineering** | Leading delivery and deploying client AI workflows into production at **Bentho** (`Jun 2026 – Present`) |
+| `S3` | **Data & ML Pipelines** | Sales-optimization ML & LightGBM forecasting (**Proyecto Everwood**, 16-student team lead), large-scale TikTok/Instagram/Facebook extraction pipelines (**MindTrack**), invoice OCR |
 | `S4` | **Edge & Signal AI** | Wi-Fi CSI 3D tomography on 4× ESP32-S3 + Raspberry Pi (**Proyecto Tri**), YOLOv8/DeepFace PTZ, FFT vibration telemetry |
-| `S5` | **GPU Infra, Local LLMs & DevTools** | Multi-GPU synchronization for local inference, GGUF/FP16/int8 quantization & fine-tuning (**Bentho** & **Hospital San Rafael × Living Labs**), offline Gemma 4 (**SEEDIA**), ONNX STT, native Windows AI CLI tooling (`headroom-windows-c`) |
+| `S5` | **GPU Infra, Local LLMs & DevTools** | Multi-GPU synchronization for local inference, `GGUF`/`FP16`/`int8` quantization & fine-tuning (**Bentho** & **Hospital San Rafael × Living Labs**), offline Gemma 4 (**SEEDIA**), ONNX STT, native Windows AI CLI tooling (`headroom-windows-c`) |
 | `S6` | **Research & Leadership** | Summer Research Fellow @ **Tecnológico de Monterrey (Programa Delfín)**, Research Leader @ **SYNTHESIS**, Researcher @ **SEEDIA** |
 
 ---
@@ -48,12 +48,12 @@ I take ambiguous AI workflows from scoping to production: multi-tenant RAG pipel
 
 ### `03 / PRODUCTION, RESEARCH & LEADERSHIP`
 
-- **Bentho — Co-founder & Forward Deployed AI Engineer**: Leading engineering execution and deploying multi-tenant RAG platforms, WhatsApp/Kommo CRM salesbots, eval suites, MCP servers, and on-prem GPU inference/quantization infrastructure for business clients.
-- **Programa Delfín — Tecnológico de Monterrey (Summer 2026)**: 31st Research Summer Fellow building the **`MindTrack Data Pipeline`**, an NLP and mental-health data engineering pipeline.
-- **Proyecto Everwood — Technical Lead**: Led a **16-student engineering team** covering data cleaning and ML modeling for sales optimization; personally built and delivered the final **Microsoft LightGBM** optimal messaging-window model.
-- **Hospital San Rafael × Living Labs — AI Hardware & GPU Infrastructure**: Built and managed multi-GPU synchronization workflows for local LLM inference, model quantization (`GGUF`/`FP16`/`int8`), and fine-tuning workloads in healthcare.
+- **Bentho — Co-founder & Forward Deployed AI Engineer** (`Jun 2026 – Present`): Leading engineering execution and deploying multi-tenant RAG platforms, WhatsApp/Kommo CRM salesbots, eval suites, MCP servers, and on-prem GPU inference/quantization infrastructure for business clients.
+- **Programa Delfín — 31st Research Summer, Tecnológico de Monterrey** (`Jun – Jul 2026`): Part of an international 6-person research team (Tecnológico de Monterrey, Universidad de Colima, USTA Colombia, a Data Science PhD candidate, project lead, and faculty advisor) on hospital-authorized, patient-consented mental-health pattern detection (**`MindTrack Data Pipeline`**). Co-engineered large-scale multi-platform **TikTok, Instagram, and Facebook** data extraction pipelines to assemble the ML training dataset.
+- **Proyecto Everwood via Living Labs — Technical Lead** (`Apr – Sep 2026`): Led a **16-student engineering team** covering data cleaning and ML modeling for sales optimization; personally built and delivered the final **Microsoft LightGBM** optimal messaging-window model.
+- **Hospital San Rafael × Living Labs — AI Hardware & GPU Infrastructure** (`Apr – Sep 2026`): Built and managed multi-GPU synchronization workflows for local LLM inference, model quantization (`GGUF`/`FP16`/`int8`), and fine-tuning workloads in healthcare.
 - **SYNTHESIS (Research Leader) & SEEDIA (Researcher)**: Directing **Proyecto Tri** (Wi-Fi CSI 3D tomography on 4× ESP32-S3 + Raspberry Pi + CavityVoxel-Former) and developing an offline quantized **Gemma 4** tutoring app for rural schools.
-- **Distinctions & Community**: **Premio Excelencia Tomasina 2025** (4.792/5.0 GPA, 100% scholarship), **2nd Place** Data Cleaning Hackathon, **6th Place** Programming Hackathon, **PlatziConf Bogotá** (Aug 2026), and AI Safety university speaker (Nov 2026).
+- **Distinctions & Community**: **Premio Excelencia Tomasina 2025** (4.792/5.0 GPA, 100% scholarship), **2nd Place** Data Cleaning Hackathon, **6th Place** Programming Hackathon, **PlatziConf Bogotá** (`Aug 2026`), and AI Safety university speaker (`Nov 2026`).
 
 ---
 
