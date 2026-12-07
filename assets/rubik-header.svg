@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" width="900" height="236" role="img" aria-label="Juan David Quijano — Forward Deployed AI Engineer">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="234" rx="16" ry="16" />
+    </clipPath>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B" />
+    </pattern>
+    <radialGradient id="cubeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E88E5" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#E53935" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base surface -->
+    <rect x="0" y="0" width="900" height="236" fill="#0F172A" />
+    <rect x="0" y="0" width="900" height="236" fill="url(#dotGrid)" />
+
+    <!-- 6-Face Rubik Accent Bar (top) -->
+    <rect x="0" y="0" width="150" height="5" fill="#1E88E5" />
+    <rect x="150" y="0" width="150" height="5" fill="#E53935" />
+    <rect x="300" y="0" width="150" height="5" fill="#43A047" />
+    <rect x="450" y="0" width="150" height="5" fill="#FB8C00" />
+    <rect x="600" y="0" width="150" height="5" fill="#FDD835" />
+    <rect x="750" y="0" width="150" height="5" fill="#F8FAFC" />
+
+    <!-- Subtle glow behind cube -->
+    <circle cx="776" cy="118" r="112" fill="url(#cubeGlow)" />
+
+    <!-- Left Text Column -->
+    <!-- Status / Location pill -->
+    <rect x="44" y="34" width="372" height="26" rx="13" fill="#1E293B" stroke="#334155" stroke-width="1" />
+    <circle cx="60" cy="47" r="4" fill="#43A047" />
+    <text x="72" y="51" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8">COLOMBIA · REMOTE (EST) · FDE &amp; AI SPRINTS</text>
+
+    <!-- Name -->
+    <text x="44" y="102" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">Juan David Quijano</text>
+
+    <!-- Role -->
+    <text x="44" y="130" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Forward Deployed AI Engineer &amp; Co-founder <tspan fill="#F8FAFC" font-weight="600">@ Bentho</tspan></text>
+
+    <!-- Philosophy -->
+    <text x="44" y="159" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13.2" font-style="italic">Solving ambiguous production problems like a 3×3: inspect, recognize patterns, execute cleanly.</text>
+
+    <!-- Modular Focus Chips -->
+    <g transform="translate(44, 180)">
+      <rect x="0" y="0" width="166" height="28" rx="6" fill="#111C33" stroke="#1E88E5" stroke-opacity="0.55" stroke-width="1" />
+      <rect x="10" y="10" width="8" height="8" rx="1.5" fill="#1E88E5" />
+      <text x="26" y="18" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600">RAG · Agents · Evals</text>
+
+      <rect x="178" y="0" width="150" height="28" rx="6" fill="#111C33" stroke="#FB8C00" stroke-opacity="0.55" stroke-width="1" />
+      <rect x="188" y="10" width="8" height="8" rx="1.5" fill="#FB8C00" />
+      <text x="204" y="18" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600">Edge &amp; Signal AI</text>
+
+      <rect x="340" y="0" width="166" height="28" rx="6" fill="#111C33" stroke="#43A047" stroke-opacity="0.55" stroke-width="1" />
+      <rect x="350" y="10" width="8" height="8" rx="1.5" fill="#43A047" />
+      <text x="366" y="18" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600">Data &amp; ML Pipelines</text>
+    </g>
+
+    <!-- Isometric 3x3 Rubik's Cube (M2 E2 S2 Checkerboard) -->
+    <g id="rubik-cube">
+      <polygon points="776.00,118.00 720.14,85.75 776.00,53.50 831.86,85.75" fill="#020617" stroke="#020617" stroke-width="3" stroke-linejoin="round" />
+      <polygon points="776.00,118.00 720.14,85.75 720.14,150.25 776.00,182.50" fill="#020617" stroke="#020617" stroke-width="3" stroke-linejoin="round" />
+      <polygon points="776.00,118.00 831.86,85.75 831.86,150.25 776.00,182.50" fill="#020617" stroke="#020617" stroke-width="3" stroke-linejoin="round" />
+    <polygon points="776.00,115.96 760.92,107.25 776.00,98.54 791.08,107.25" fill="#F8FAFC" />
+    <polygon points="794.62,105.21 779.54,96.50 794.62,87.79 809.70,96.50" fill="#FDD835" />
+    <polygon points="813.24,94.46 798.16,85.75 813.24,77.04 828.32,85.75" fill="#F8FAFC" />
+    <polygon points="757.38,105.21 742.30,96.50 757.38,87.79 772.46,96.50" fill="#FDD835" />
+    <polygon points="776.00,94.46 760.92,85.75 776.00,77.04 791.08,85.75" fill="#F8FAFC" />
+    <polygon points="794.62,83.71 779.54,75.00 794.62,66.29 809.70,75.00" fill="#FDD835" />
+    <polygon points="738.76,94.46 723.68,85.75 738.76,77.04 753.84,85.75" fill="#F8FAFC" />
+    <polygon points="757.38,83.71 742.30,75.00 757.38,66.29 772.46,75.00" fill="#FDD835" />
+    <polygon points="776.00,72.96 760.92,64.25 776.00,55.54 791.08,64.25" fill="#F8FAFC" />
+    <polygon points="774.23,119.02 759.15,110.31 759.15,127.73 774.23,136.44" fill="#E53935" />
+    <polygon points="774.23,140.52 759.15,131.81 759.15,149.23 774.23,157.94" fill="#FB8C00" />
+    <polygon points="774.23,162.02 759.15,153.31 759.15,170.73 774.23,179.44" fill="#E53935" />
+    <polygon points="755.61,108.27 740.53,99.56 740.53,116.98 755.61,125.69" fill="#FB8C00" />
+    <polygon points="755.61,129.77 740.53,121.06 740.53,138.48 755.61,147.19" fill="#E53935" />
+    <polygon points="755.61,151.27 740.53,142.56 740.53,159.98 755.61,168.69" fill="#FB8C00" />
+    <polygon points="736.99,97.52 721.91,88.81 721.91,106.23 736.99,114.94" fill="#E53935" />
+    <polygon points="736.99,119.02 721.91,110.31 721.91,127.73 736.99,136.44" fill="#FB8C00" />
+    <polygon points="736.99,140.52 721.91,131.81 721.91,149.23 736.99,157.94" fill="#E53935" />
+    <polygon points="777.77,119.02 792.85,110.31 792.85,127.73 777.77,136.44" fill="#1E88E5" />
+    <polygon points="777.77,140.52 792.85,131.81 792.85,149.23 777.77,157.94" fill="#43A047" />
+    <polygon points="777.77,162.02 792.85,153.31 792.85,170.73 777.77,179.44" fill="#1E88E5" />
+    <polygon points="796.39,108.27 811.47,99.56 811.47,116.98 796.39,125.69" fill="#43A047" />
+    <polygon points="796.39,129.77 811.47,121.06 811.47,138.48 796.39,147.19" fill="#1E88E5" />
+    <polygon points="796.39,151.27 811.47,142.56 811.47,159.98 796.39,168.69" fill="#43A047" />
+    <polygon points="815.01,97.52 830.09,88.81 830.09,106.23 815.01,114.94" fill="#1E88E5" />
+    <polygon points="815.01,119.02 830.09,110.31 830.09,127.73 815.01,136.44" fill="#43A047" />
+    <polygon points="815.01,140.52 830.09,131.81 830.09,149.23 815.01,157.94" fill="#1E88E5" />
+    </g>
+
+    <!-- Subtle Algorithm Notation Tag -->
+    <text x="776" y="210" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">M2 E2 S2 · 3×3</text>
+  </g>
+
+  <!-- Crisp border -->
+  <rect x="1" y="1" width="898" height="234" rx="16" ry="16" fill="none" stroke="#334155" stroke-width="1.5" />
+</svg>

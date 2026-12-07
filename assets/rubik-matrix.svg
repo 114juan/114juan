@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 326" width="900" height="326" role="img" aria-label="6-Face Rubik Engineering Matrix">
+  <rect x="1" y="1" width="898" height="324" rx="16" ry="16" fill="#0F172A" stroke="#334155" stroke-width="1.5" />
+
+  <!-- Header Row -->
+  <text x="28" y="38" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="16" font-weight="700">6-Face Engineering Matrix</text>
+  <text x="252" y="38" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">· One system, six specialized faces</text>
+
+  <!-- 6-color legend squares top right -->
+  <g transform="translate(778, 26)">
+    <rect x="0" y="0" width="12" height="12" rx="2.5" fill="#1E88E5" />
+    <rect x="16" y="0" width="12" height="12" rx="2.5" fill="#E53935" />
+    <rect x="32" y="0" width="12" height="12" rx="2.5" fill="#43A047" />
+    <rect x="48" y="0" width="12" height="12" rx="2.5" fill="#FB8C00" />
+    <rect x="64" y="0" width="12" height="12" rx="2.5" fill="#FDD835" />
+    <rect x="80" y="0" width="12" height="12" rx="2.5" fill="#F8FAFC" />
+  </g>
+
+  <line x1="28" y1="52" x2="872" y2="52" stroke="#1E293B" stroke-width="1" />
+
+  <!-- 3x2 Matrix Cards -->
+    <g>
+      <rect x="28" y="66" width="272" height="114" rx="12" fill="#111C33" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="28" y="78" width="4" height="90" rx="2" fill="#1E88E5" />
+      <text x="44" y="92" fill="#1E88E5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.0">BLUE FACE</text>
+      <text x="44" y="115" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="15.5" font-weight="700">AI Agents &amp; RAG</text>
+      <text x="44" y="140" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.8">Multi-tenant RAG, citation evals,</text>
+      <text x="44" y="158" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.8">MCP servers &amp; WhatsApp CRM bots</text>
+      <rect x="264" y="82" width="5.5" height="5.5" rx="1" fill="#1E88E5" fill-opacity="0.78" />
+      <rect x="271" y="82" width="5.5" height="5.5" rx="1" fill="#1E88E5" fill-opacity="0.78" />
+      <rect x="278" y="82" width="5.5" height="5.5" rx="1" fill="#1E88E5" fill-opacity="0.78" />
+      <rect x="264" y="89" width="5.5" height="5.5" rx="1" fill="#1E88E5" fill-opacity="0.78" />
+      <rect x="271" y="89" width="5.5" height="5.5" rx="1" fill="#1E88E5" fill-opacity="0.95" />
+      <rect x="278" y="89" width="5.5" height="5.5" rx="1" fill="#1E88E5" fill-opacity="0.78" />
+      <rect x="264" y="96" width="5.5" height="5.5" rx="1" fill="#1E88E5" fill-opacity="0.78" />
+      <rect x="271" y="96" width="5.5" height="5.5" rx="1" fill="#1E88E5" fill-opacity="0.78" />
+      <rect x="278" y="96" width="5.5" height="5.5" rx="1" fill="#1E88E5" fill-opacity="0.78" />
+    </g>
+    <g>
+      <rect x="314" y="66" width="272" height="114" rx="12" fill="#111C33" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="314" y="78" width="4" height="90" rx="2" fill="#E53935" />
+      <text x="330" y="92" fill="#E53935" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.0">RED FACE</text>
+      <text x="330" y="115" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="15.5" font-weight="700">Forward Deployed Eng</text>
+      <text x="330" y="140" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.8">Zero-to-prod client deployments,</text>
+      <text x="330" y="158" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.8">scoped sprints &amp; latency tuning</text>
+      <rect x="550" y="82" width="5.5" height="5.5" rx="1" fill="#E53935" fill-opacity="0.78" />
+      <rect x="557" y="82" width="5.5" height="5.5" rx="1" fill="#E53935" fill-opacity="0.78" />
+      <rect x="564" y="82" width="5.5" height="5.5" rx="1" fill="#E53935" fill-opacity="0.78" />
+      <rect x="550" y="89" width="5.5" height="5.5" rx="1" fill="#E53935" fill-opacity="0.78" />
+      <rect x="557" y="89" width="5.5" height="5.5" rx="1" fill="#E53935" fill-opacity="0.95" />
+      <rect x="564" y="89" width="5.5" height="5.5" rx="1" fill="#E53935" fill-opacity="0.78" />
+      <rect x="550" y="96" width="5.5" height="5.5" rx="1" fill="#E53935" fill-opacity="0.78" />
+      <rect x="557" y="96" width="5.5" height="5.5" rx="1" fill="#E53935" fill-opacity="0.78" />
+      <rect x="564" y="96" width="5.5" height="5.5" rx="1" fill="#E53935" fill-opacity="0.78" />
+    </g>
+    <g>
+      <rect x="600" y="66" width="272" height="114" rx="12" fill="#111C33" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="600" y="78" width="4" height="90" rx="2" fill="#43A047" />
+      <text x="616" y="92" fill="#43A047" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.0">GREEN FACE</text>
+      <text x="616" y="115" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="15.5" font-weight="700">Data &amp; ML Pipelines</text>
+      <text x="616" y="140" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.8">LightGBM forecasting, ETL &amp; SQL,</text>
+      <text x="616" y="158" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.8">invoice OCR &amp; strict JSON schemas</text>
+      <rect x="836" y="82" width="5.5" height="5.5" rx="1" fill="#43A047" fill-opacity="0.78" />
+      <rect x="843" y="82" width="5.5" height="5.5" rx="1" fill="#43A047" fill-opacity="0.78" />
+      <rect x="850" y="82" width="5.5" height="5.5" rx="1" fill="#43A047" fill-opacity="0.78" />
+      <rect x="836" y="89" width="5.5" height="5.5" rx="1" fill="#43A047" fill-opacity="0.78" />
+      <rect x="843" y="89" width="5.5" height="5.5" rx="1" fill="#43A047" fill-opacity="0.95" />
+      <rect x="850" y="89" width="5.5" height="5.5" rx="1" fill="#43A047" fill-opacity="0.78" />
+      <rect x="836" y="96" width="5.5" height="5.5" rx="1" fill="#43A047" fill-opacity="0.78" />
+      <rect x="843" y="96" width="5.5" height="5.5" rx="1" fill="#43A047" fill-opacity="0.78" />
+      <rect x="850" y="96" width="5.5" height="5.5" rx="1" fill="#43A047" fill-opacity="0.78" />
+    </g>
+    <g>
+      <rect x="28" y="194" width="272" height="114" rx="12" fill="#111C33" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="28" y="206" width="4" height="90" rx="2" fill="#FB8C00" />
+      <text x="44" y="220" fill="#FB8C00" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.0">ORANGE FACE</text>
+      <text x="44" y="243" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="15.5" font-weight="700">Edge &amp; Signal AI</text>
+      <text x="44" y="268" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.8">Wi-Fi CSI 3D tomography (ESP32-S3),</text>
+      <text x="44" y="286" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.8">YOLOv8 PTZ &amp; FFT vibration telemetry</text>
+      <rect x="264" y="210" width="5.5" height="5.5" rx="1" fill="#FB8C00" fill-opacity="0.78" />
+      <rect x="271" y="210" width="5.5" height="5.5" rx="1" fill="#FB8C00" fill-opacity="0.78" />
+      <rect x="278" y="210" width="5.5" height="5.5" rx="1" fill="#FB8C00" fill-opacity="0.78" />
+      <rect x="264" y="217" width="5.5" height="5.5" rx="1" fill="#FB8C00" fill-opacity="0.78" />
+      <rect x="271" y="217" width="5.5" height="5.5" rx="1" fill="#FB8C00" fill-opacity="0.95" />
+      <rect x="278" y="217" width="5.5" height="5.5" rx="1" fill="#FB8C00" fill-opacity="0.78" />
+      <rect x="264" y="224" width="5.5" height="5.5" rx="1" fill="#FB8C00" fill-opacity="0.78" />
+      <rect x="271" y="224" width="5.5" height="5.5" rx="1" fill="#FB8C00" fill-opacity="0.78" />
+      <rect x="278" y="224" width="5.5" height="5.5" rx="1" fill="#FB8C00" fill-opacity="0.78" />
+    </g>
+    <g>
+      <rect x="314" y="194" width="272" height="114" rx="12" fill="#111C33" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="314" y="206" width="4" height="90" rx="2" fill="#FDD835" />
+      <text x="330" y="220" fill="#FDD835" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.0">YELLOW FACE</text>
+      <text x="330" y="243" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="15.5" font-weight="700">Local LLMs &amp; Infra</text>
+      <text x="330" y="268" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.8">Quantized Gemma 4 offline tutoring,</text>
+      <text x="330" y="286" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.8">PyTorch-free ONNX STT, FastAPI, Docker</text>
+      <rect x="550" y="210" width="5.5" height="5.5" rx="1" fill="#FDD835" fill-opacity="0.78" />
+      <rect x="557" y="210" width="5.5" height="5.5" rx="1" fill="#FDD835" fill-opacity="0.78" />
+      <rect x="564" y="210" width="5.5" height="5.5" rx="1" fill="#FDD835" fill-opacity="0.78" />
+      <rect x="550" y="217" width="5.5" height="5.5" rx="1" fill="#FDD835" fill-opacity="0.78" />
+      <rect x="557" y="217" width="5.5" height="5.5" rx="1" fill="#FDD835" fill-opacity="0.95" />
+      <rect x="564" y="217" width="5.5" height="5.5" rx="1" fill="#FDD835" fill-opacity="0.78" />
+      <rect x="550" y="224" width="5.5" height="5.5" rx="1" fill="#FDD835" fill-opacity="0.78" />
+      <rect x="557" y="224" width="5.5" height="5.5" rx="1" fill="#FDD835" fill-opacity="0.78" />
+      <rect x="564" y="224" width="5.5" height="5.5" rx="1" fill="#FDD835" fill-opacity="0.78" />
+    </g>
+    <g>
+      <rect x="600" y="194" width="272" height="114" rx="12" fill="#111C33" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="600" y="206" width="4" height="90" rx="2" fill="#F8FAFC" />
+      <text x="616" y="220" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.0">WHITE FACE</text>
+      <text x="616" y="243" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="15.5" font-weight="700">Research &amp; Leadership</text>
+      <text x="616" y="268" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.8">Research Leader @ SYNTHESIS &amp; SEEDIA,</text>
+      <text x="616" y="286" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.8">4.792 GPA · Excelencia Tomasina 2025</text>
+      <rect x="836" y="210" width="5.5" height="5.5" rx="1" fill="#F8FAFC" fill-opacity="0.78" />
+      <rect x="843" y="210" width="5.5" height="5.5" rx="1" fill="#F8FAFC" fill-opacity="0.78" />
+      <rect x="850" y="210" width="5.5" height="5.5" rx="1" fill="#F8FAFC" fill-opacity="0.78" />
+      <rect x="836" y="217" width="5.5" height="5.5" rx="1" fill="#F8FAFC" fill-opacity="0.78" />
+      <rect x="843" y="217" width="5.5" height="5.5" rx="1" fill="#F8FAFC" fill-opacity="0.95" />
+      <rect x="850" y="217" width="5.5" height="5.5" rx="1" fill="#F8FAFC" fill-opacity="0.78" />
+      <rect x="836" y="224" width="5.5" height="5.5" rx="1" fill="#F8FAFC" fill-opacity="0.78" />
+      <rect x="843" y="224" width="5.5" height="5.5" rx="1" fill="#F8FAFC" fill-opacity="0.78" />
+      <rect x="850" y="224" width="5.5" height="5.5" rx="1" fill="#F8FAFC" fill-opacity="0.78" />
+    </g>
+</svg>
