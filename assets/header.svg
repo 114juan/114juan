@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 212" width="900" height="212" role="img" aria-label="Juan David Quijano — Forward Deployed AI Engineer">
+  <!-- Warm Ivory Architectural Surface -->
+  <rect x="0.5" y="0.5" width="899" height="211" rx="3" fill="#FAF9F6" stroke="#D6D1C7" stroke-width="1" />
+
+  <!-- Subtle Structural Hairline Bands -->
+  <rect x="1" y="1" width="898" height="33" fill="#FFFFFF" />
+  <rect x="1" y="178" width="898" height="33" fill="#FFFFFF" />
+
+  <!-- Architectural Grid Rules -->
+  <line x1="1" y1="34" x2="899" y2="34" stroke="#E2DDD5" stroke-width="1" />
+  <line x1="1" y1="178" x2="899" y2="178" stroke="#E2DDD5" stroke-width="1" />
+  <line x1="640" y1="34" x2="640" y2="178" stroke="#E2DDD5" stroke-width="1" />
+
+  <!-- Subtle Interior Column Hairlines (Cloudflare Schematic Rhythm) -->
+  <line x1="28" y1="34" x2="28" y2="178" stroke="#E2DDD5" stroke-width="0.75" stroke-dasharray="2 4" />
+  <line x1="872" y1="34" x2="872" y2="178" stroke="#E2DDD5" stroke-width="0.75" stroke-dasharray="2 4" />
+
+  <!-- Corner & Grid Registration Marks (+) -->
+  <line x1="636.0" y1="34.0" x2="644.0" y2="34.0" stroke="#B8B1A6" stroke-width="1" />
+  <line x1="640.0" y1="30.0" x2="640.0" y2="38.0" stroke="#B8B1A6" stroke-width="1" />
+  <line x1="636.0" y1="178.0" x2="644.0" y2="178.0" stroke="#B8B1A6" stroke-width="1" />
+  <line x1="640.0" y1="174.0" x2="640.0" y2="182.0" stroke="#B8B1A6" stroke-width="1" />
+  <line x1="24.0" y1="34.0" x2="32.0" y2="34.0" stroke="#B8B1A6" stroke-width="1" />
+  <line x1="28.0" y1="30.0" x2="28.0" y2="38.0" stroke="#B8B1A6" stroke-width="1" />
+  <line x1="868.0" y1="34.0" x2="876.0" y2="34.0" stroke="#B8B1A6" stroke-width="1" />
+  <line x1="872.0" y1="30.0" x2="872.0" y2="38.0" stroke="#B8B1A6" stroke-width="1" />
+  <line x1="24.0" y1="178.0" x2="32.0" y2="178.0" stroke="#B8B1A6" stroke-width="1" />
+  <line x1="28.0" y1="174.0" x2="28.0" y2="182.0" stroke="#B8B1A6" stroke-width="1" />
+  <line x1="868.0" y1="178.0" x2="876.0" y2="178.0" stroke="#B8B1A6" stroke-width="1" />
+  <line x1="872.0" y1="174.0" x2="872.0" y2="182.0" stroke="#B8B1A6" stroke-width="1" />
+
+  <!-- Top Editorial Bar -->
+  <rect x="28" y="14" width="6" height="6" rx="1" fill="#F38020" />
+  <text x="42" y="20.5" fill="#18181B" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.9">114JUAN / PROFILE SPEC</text>
+  <text x="872" y="20.5" text-anchor="end" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="0.6">COLOMBIA · REMOTE (EST) · FDE &amp; AI SPRINTS</text>
+
+  <!-- Main Editorial Typography Column -->
+  <rect x="44" y="60" width="2.5" height="64" fill="#F38020" />
+  <text x="58" y="88" fill="#18181B" font-family="'IBM Plex Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="33" font-weight="600" letter-spacing="-0.8">Juan David Quijano</text>
+  <text x="58" y="116" fill="#57534E" font-family="'IBM Plex Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Forward Deployed AI Engineer &amp; Co-founder <tspan fill="#18181B" font-weight="600">@ Bentho</tspan></text>
+
+  <text x="58" y="150" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2">State inspection, pattern recognition, deterministic execution.</text>
+
+  <!-- Abstract 3x3 Modular State Matrix Schematic -->
+  <text x="733.0" y="46" text-anchor="middle" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">0</text>
+  <text x="772.0" y="46" text-anchor="middle" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">1</text>
+  <text x="811.0" y="46" text-anchor="middle" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">2</text>
+  <text x="706" y="72.0" text-anchor="end" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">A</text>
+  <text x="706" y="111.0" text-anchor="end" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">B</text>
+  <text x="706" y="150.0" text-anchor="end" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">C</text>
+  <line x1="733.0" y1="69.0" x2="811.0" y2="147.0" stroke="#E2DDD5" stroke-width="1" stroke-dasharray="2.5 2.5" />
+  <rect x="716" y="52" width="34" height="34" rx="2" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1" />
+  <rect x="721" y="57" width="5.5" height="5.5" rx="1" fill="#1D4ED8" />
+  <text x="745" y="80" text-anchor="end" fill="#18181B" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600">S1</text>
+  <rect x="755" y="52" width="34" height="34" rx="2" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1" />
+  <text x="784" y="80" text-anchor="end" fill="#A8A29E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="400">01</text>
+  <rect x="794" y="52" width="34" height="34" rx="2" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1" />
+  <rect x="799" y="57" width="5.5" height="5.5" rx="1" fill="#C8322B" />
+  <text x="823" y="80" text-anchor="end" fill="#18181B" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600">S2</text>
+  <rect x="716" y="91" width="34" height="34" rx="2" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1" />
+  <text x="745" y="119" text-anchor="end" fill="#A8A29E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="400">10</text>
+  <rect x="755" y="91" width="34" height="34" rx="2" fill="#FFF7F0" stroke="#F38020" stroke-width="1.2" />
+  <rect x="760" y="96" width="5.5" height="5.5" rx="1" fill="#F38020" />
+  <text x="784" y="119" text-anchor="end" fill="#D95D14" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600">ST</text>
+  <rect x="794" y="91" width="34" height="34" rx="2" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1" />
+  <rect x="799" y="96" width="5.5" height="5.5" rx="1" fill="#2E7D32" />
+  <text x="823" y="119" text-anchor="end" fill="#18181B" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600">S3</text>
+  <rect x="716" y="130" width="34" height="34" rx="2" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1" />
+  <rect x="721" y="135" width="5.5" height="5.5" rx="1" fill="#B45309" />
+  <text x="745" y="158" text-anchor="end" fill="#18181B" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600">S5</text>
+  <rect x="755" y="130" width="34" height="34" rx="2" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1" />
+  <text x="784" y="158" text-anchor="end" fill="#A8A29E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="400">21</text>
+  <rect x="794" y="130" width="34" height="34" rx="2" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1" />
+  <rect x="799" y="135" width="5.5" height="5.5" rx="1" fill="#18181B" />
+  <text x="823" y="158" text-anchor="end" fill="#18181B" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600">S6</text>
+
+  <!-- Bottom Index Bar -->
+  <g transform="translate(28, 191.5)">
+    <rect x="0" y="0" width="6" height="6" rx="1" fill="#1D4ED8" />
+    <rect x="10" y="0" width="6" height="6" rx="1" fill="#C8322B" />
+    <rect x="20" y="0" width="6" height="6" rx="1" fill="#2E7D32" />
+    <rect x="30" y="0" width="6" height="6" rx="1" fill="#F38020" />
+    <rect x="40" y="0" width="6" height="6" rx="1" fill="#B45309" />
+    <rect x="50" y="0" width="6" height="6" rx="1" fill="#18181B" />
+  </g>
+  <text x="96" y="198" fill="#57534E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" letter-spacing="0.7">RAG · FDE · DATA/ML · EDGE/SIGNAL AI · LOCAL LLMS · RESEARCH</text>
+  <text x="872" y="198" text-anchor="end" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" letter-spacing="0.7">MODULAR STATE / 3×3</text>
+</svg>
