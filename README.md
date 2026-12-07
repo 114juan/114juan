@@ -34,7 +34,7 @@ I build and ship production AI systems end-to-end: multi-tenant RAG pipelines, W
 | **Red** | **Forward Deployed Engineering** | Leading developers and taking ambiguous client workflows from discovery to production at **Bentho** |
 | **Green** | **Data & ML Pipelines** | LightGBM forecasting (**Proyecto Everwood**), structured invoice OCR, SQL/ETL analytics |
 | **Orange** | **Edge & Signal AI** | Wi-Fi CSI 3D tomography on 4× ESP32-S3 + Raspberry Pi (**Proyecto Tri**), YOLOv8/DeepFace PTZ, FFT vibration telemetry |
-| **Yellow** | **Local LLMs & Infra** | Offline quantized Gemma 4 tutoring (**SEEDIA**), PyTorch-free ONNX STT, FastAPI, Docker, Redis, MQTT |
+| **Yellow** | **Local LLMs & Infra** | Offline quantized Gemma 4 tutoring (**SEEDIA**), PyTorch-free ONNX STT, Windows AI CLI tooling (`headroom-windows-c`), FastAPI, Docker, Redis |
 | **White** | **Research & Leadership** | Research Leader @ **SYNTHESIS**, Researcher @ **SEEDIA**, **Hospital San Rafael × Living Labs** collaboration |
 
 </details>
@@ -45,6 +45,7 @@ I build and ship production AI systems end-to-end: multi-tenant RAG pipelines, W
 
 | System | Face | What It Solves | Core Stack |
 | :--- | :---: | :--- | :--- |
+| [**`headroom-windows-c`**](https://github.com/114juan/headroom-windows-c) | 🟨 | Native Windows port (`msvcrt.locking`, Keyring, `install.ps1`) & expanded fork of `headroom`: zero-token capacity tracker, spend-velocity dashboard, and conversation-preserving rotator for Claude, Codex, Grok & Antigravity CLIs | `Python` `Windows` `CLI` `AI DevTools` |
 | [**`cite-lens`**](https://github.com/114juan/cite-lens) | 🟦 | Citation-verified structured extraction & exact `[start-end]` transcript timestamp alignment for LLM/RAG pipelines | `Python` `RAG` `Evals` `NLP` |
 | [**`voxcube-stt`**](https://github.com/114juan/voxcube-stt) | 🟨 | PyTorch-free speech-to-text microservice combining ONNX Parakeet, Silero VAD anti-hallucination gating, and FastAPI | `Python` `ONNX` `FastAPI` `Docker` |
 | [**`tri-captura-csi`**](https://github.com/triceraptor-Usta/tri-captura-csi) & [**`tri-localizacion-2d`**](https://github.com/triceraptor-Usta/tri-localizacion-2d) | 🟧 | **Proyecto Tri (SYNTHESIS)**: Wi-Fi CSI 3D volumetric sensing across 4× ESP32-S3 nodes, Raspberry Pi edge hub, and CavityVoxel-Former | `Python` `ESP32-S3` `Signal AI` `Deep Learning` |
