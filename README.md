@@ -49,7 +49,7 @@ Forward Deployed AI Engineer & Co-founder at [**Bentho**](https://bentho.ai) (`J
       <strong><a href="https://github.com/114juan/Mosasaurus-FaceRec">Mosasaurus-FaceRec</a></strong> · <strong><a href="https://github.com/114juan/Fisicosaurus-IoT">Fisicosaurus-IoT</a></strong> · <strong><a href="https://github.com/114juan/Bill-Analyst">Bill-Analyst</a></strong> — YOLOv8/DeepFace PTZ microservices, ESP32 FFT telemetry &amp; invoice OCR.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/114juan/quijano-dev"><img src="./assets/cards/quijano-dev.png" alt="quijano.dev interactive portfolio" width="100%" /></a><br />
+      <a href="https://github.com/114juan/quijano-dev"><img src="./assets/cards/quijano-dev-v2.png" alt="quijano.dev interactive portfolio" width="100%" /></a><br />
       <strong><a href="https://github.com/114juan/quijano-dev">quijano-dev</a></strong> — Bilingual (<code>EN</code>/<code>ES</code>) Cloudflare Ivory portfolio with interactive 3D Megaminx.
     </td>
   </tr>
