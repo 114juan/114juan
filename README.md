@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Juan David Quijano — Forward Deployed AI Engineer" width="100%" />
+  <img src="./assets/banner-colombia.svg" alt="Juan David Quijano — Forward Deployed AI Engineer" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://bentho.ai"><strong>bentho.ai</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/juan-david-quijano-bustos-b8bb45297">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/juandavidquijano">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:juandavidquijanobustos@gmail.com">juandavidquijanobustos@gmail.com</a> &nbsp;·&nbsp;
   <a href="https://github.com/114juan/quijano-dev"><code>quijano.dev</code></a> &nbsp;·&nbsp;
   <code>Colombia</code>
@@ -59,4 +59,4 @@ Forward Deployed AI Engineer & Co-founder at [**Bentho**](https://bentho.ai) (`J
 
 **Recognition** — Premio Excelencia Tomasina 2025 (4.792 GPA, USTA Tunja, `2025 – 2028`) · 2nd Place Data Cleaning & 6th Place Programming Hackathons · PlatziConf Bogotá (`Aug 2026`) · AI Safety Speaker (`Nov 2026`)
 
-**Contact** — FDE / Applied AI roles & scoped AI automation sprints: [LinkedIn](https://www.linkedin.com/in/juan-david-quijano-bustos-b8bb45297) · [`juandavidquijanobustos@gmail.com`](mailto:juandavidquijanobustos@gmail.com)
+**Contact** — FDE / Applied AI roles & scoped AI automation sprints: [LinkedIn](https://www.linkedin.com/in/juandavidquijano) · [`juandavidquijanobustos@gmail.com`](mailto:juandavidquijanobustos@gmail.com)
