@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220" role="img" aria-label="VoxCube-STT and Cite-Lens Pipeline">
+  <rect x="0.5" y="0.5" width="419" height="219" rx="8" fill="#FAF9F6" stroke="#E7E4DC" stroke-width="1" />
+  <rect x="20" y="18" width="6" height="6" rx="1.5" fill="#D97706" />
+  <text x="33" y="24.5" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.9">VOXCUBE-STT &amp; CITE-LENS</text>
+
+  <!-- Track 1: voxcube-stt -->
+  <rect x="20" y="46" width="380" height="60" rx="6" fill="#FFFFFF" stroke="#E7E4DC" stroke-width="1" />
+  <rect x="34" y="71.0" width="4" height="10" rx="2" fill="#D4CFC4" />
+  <rect x="41" y="67.0" width="4" height="18" rx="2" fill="#F38020" />
+  <rect x="48" y="62.0" width="4" height="28" rx="2" fill="#F38020" />
+  <rect x="55" y="65.0" width="4" height="22" rx="2" fill="#F38020" />
+  <rect x="62" y="70.0" width="4" height="12" rx="2" fill="#D4CFC4" />
+  <rect x="69" y="73.0" width="4" height="6" rx="2" fill="#D4CFC4" />
+  <rect x="76" y="73.5" width="4" height="5" rx="2" fill="#D4CFC4" />
+  <rect x="83" y="64.0" width="4" height="24" rx="2" fill="#F38020" />
+  <rect x="90" y="60.0" width="4" height="32" rx="2" fill="#F38020" />
+  <rect x="97" y="63.0" width="4" height="26" rx="2" fill="#F38020" />
+  <rect x="104" y="68.0" width="4" height="16" rx="2" fill="#F38020" />
+  <rect x="111" y="72.0" width="4" height="8" rx="2" fill="#D4CFC4" />
+  <line x1="126" y1="76" x2="152" y2="76" stroke="#D4CFC4" stroke-width="1.2" />
+  <polygon points="152,73 158,76 152,79" fill="#78716C" />
+
+  <rect x="158" y="59" width="102" height="34" rx="5" fill="#FFF5EC" stroke="#F38020" stroke-width="1.1" />
+  <text x="209" y="74" text-anchor="middle" fill="#141413" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600">Silero VAD</text>
+  <text x="209" y="86" text-anchor="middle" fill="#57534E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.8">ONNX Parakeet</text>
+
+  <line x1="260" y1="76" x2="284" y2="76" stroke="#F38020" stroke-width="1.2" />
+  <polygon points="284,73 290,76 284,79" fill="#F38020" />
+
+  <rect x="290" y="61" width="96" height="30" rx="5" fill="#F3F0E9" />
+  <text x="338" y="75" text-anchor="middle" fill="#141413" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600">PyTorch-free</text>
+  <text x="338" y="86" text-anchor="middle" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.8">FastAPI STT</text>
+
+  <!-- Track 2: cite-lens -->
+  <rect x="20" y="116" width="380" height="58" rx="6" fill="#FFFFFF" stroke="#E7E4DC" stroke-width="1" />
+  <rect x="34" y="131" width="128" height="28" rx="4" fill="#F3F0E9" />
+  <text x="44" y="143" fill="#57534E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8">"literal verified quote"</text>
+  <rect x="44" y="149" width="84" height="3" rx="1.5" fill="#F38020" fill-opacity="0.7" />
+
+  <line x1="162" y1="145" x2="196" y2="145" stroke="#D4CFC4" stroke-width="1.2" />
+  <polygon points="196,142 202,145 196,148" fill="#78716C" />
+
+  <rect x="202" y="129" width="88" height="32" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-opacity="0.4" stroke-width="1" />
+  <text x="246" y="144" text-anchor="middle" fill="#2563EB" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600">[12.4–16.8s]</text>
+  <text x="246" y="155" text-anchor="middle" fill="#57534E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5">timestamp map</text>
+
+  <line x1="290" y1="145" x2="310" y2="145" stroke="#D4CFC4" stroke-width="1.2" />
+  <polygon points="310,142 316,145 310,148" fill="#78716C" />
+
+  <rect x="316" y="129" width="70" height="32" rx="5" fill="#F0FDF4" stroke="#16A34A" stroke-opacity="0.4" stroke-width="1" />
+  <text x="351" y="148" text-anchor="middle" fill="#16A34A" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600">JSON OK</text>
+
+  <text x="20" y="198" fill="#57534E" font-family="'IBM Plex Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Speech Transcription &amp; Citation Alignment</text>
+  <text x="400" y="198" text-anchor="end" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">44/44 pytest</text>
+
+</svg>
