@@ -22,11 +22,11 @@ I specialize in extracting, centralizing, and analyzing public social and open-w
 
 | Index | Domain | Focus |
 | :--- | :--- | :--- |
-| `S1` | **AI Agents & RAG** | Multi-tenant RAG, citation-verified extraction, evidence-grounded fact-checking, eval harnesses, MCP servers, WhatsApp & Kommo CRM bots |
+| `S1` | **AI Agents & RAG** | Multi-tenant RAG, citation-verified extraction, evidence-grounded fact-checking, eval harnesses, MCP servers, context engineering, prompt caching & agent loop optimization |
 | `S2` | **Forward Deployed Engineering** | Zero-friction operational products at [**Bentho**](https://bentho.ai) (`Jun 2026 – Present`), adaptive RSI agentic UIs, client delivery |
 | `S3` | **Data & ML Pipelines** | Public social & open-web extraction pipelines (**MindTrack** & **Bentho**), sales-optimization ML & LightGBM (**Proyecto Everwood**, 16-student team lead), invoice OCR |
 | `S4` | **Edge & Signal AI** | Wi-Fi CSI 3D tomography on 4× ESP32-S3 + Raspberry Pi (**Proyecto Tri**), YOLOv8/DeepFace PTZ, FFT vibration telemetry |
-| `S5` | **GPU Infra, Local LLMs & DevTools** | Multi-GPU synchronization for local inference, `GGUF`/`FP16`/`int8` quantization & fine-tuning (**Bentho** & **Hospital San Rafael × Living Labs**), offline Gemma 4 (**SEEDIA**), ONNX STT, native Windows AI CLI tooling (`headroom-windows-c`) |
+| `S5` | **GPU Infra, Local LLMs & DevTools** | Self-hosted multi-GPU inference, `GGUF`/`FP16`/`int8` quantization & fine-tuning (**Bentho** & **Hospital San Rafael × Living Labs**), autonomous RAG-to-video synthesis, hybrid local-GPU/API routing, offline Gemma 4 (**SEEDIA**), ONNX STT, `headroom-windows-c` |
 | `S6` | **Research & Leadership** | Summer Research Fellow @ **Tecnológico de Monterrey (Programa Delfín)**, Research Leader @ **SYNTHESIS**, Researcher @ **SEEDIA** |
 
 ---
@@ -49,7 +49,7 @@ I specialize in extracting, centralizing, and analyzing public social and open-w
 
 ### `03 / PRODUCTION, RESEARCH & LEADERSHIP`
 
-- [**Bentho**](https://bentho.ai) **— Co-founder & Forward Deployed AI Engineer** (`Jun 2026 – Present`): Leading engineering delivery across multi-tenant RAG platforms, WhatsApp/Kommo CRM salesbots, eval suites, MCP servers, and on-prem GPU inference/quantization infrastructure. Combines public social and open-web data extraction & centralization (drawing on techniques from the **Tec de Monterrey `MindTrack`** pipeline and **`factcheck-lens`**) with **agentic analysis**, **self-configurable / adaptive (RSI) interfaces**, and **interactive agentic UIs** — turning operational bottlenecks into zero-friction tools where non-technical users get immediate, actionable clarity instead of raw spreadsheets or Excel dumps.
+- [**Bentho**](https://bentho.ai) **— Co-founder & Forward Deployed AI Engineer** (`Jun 2026 – Present`): Leading engineering delivery across multi-tenant RAG platforms, WhatsApp/Kommo CRM salesbots, eval suites, MCP servers, and on-prem GPU inference/quantization infrastructure. Combines public social and open-web data extraction & centralization (drawing on techniques from the **Tec de Monterrey `MindTrack`** pipeline and **`factcheck-lens`**) with **agentic analysis**, **self-configurable / adaptive (RSI) interfaces**, and **interactive agentic UIs** — turning operational bottlenecks into zero-friction tools instead of raw spreadsheets or Excel dumps. Built an **autonomous RAG-to-video agentic pipeline** (image, video, and voice synthesis directly from RAG knowledge bases on self-hosted GPUs to eliminate external API dependency), plus **cache-hit optimization**, **context engineering**, **agent loop optimization**, and **hybrid local-GPU vs. frontier-API routing** to reduce token spend and API credit consumption.
 - **Programa Delfín — 31st Research Summer, Tecnológico de Monterrey** (`Jun – Jul 2026`): Part of an international 6-person research team (Tecnológico de Monterrey, Universidad de Colima, USTA Colombia, a Data Science PhD candidate, project lead, and faculty advisor) on hospital-authorized, patient-consented mental-health pattern detection (**`MindTrack Data Pipeline`**). Co-engineered large-scale multi-platform **TikTok, Instagram, and Facebook** data extraction pipelines to assemble the ML training dataset.
 - **Proyecto Everwood via Living Labs — Technical Lead** (`Apr – Sep 2026`): Led a **16-student engineering team** covering data cleaning and ML modeling for sales optimization; personally built and delivered the final **Microsoft LightGBM** optimal messaging-window model.
 - **Hospital San Rafael × Living Labs — AI Hardware & GPU Infrastructure** (`Apr – Sep 2026`): Built and managed multi-GPU synchronization workflows for local LLM inference, model quantization (`GGUF`/`FP16`/`int8`), and fine-tuning workloads in healthcare.
@@ -60,8 +60,8 @@ I specialize in extracting, centralizing, and analyzing public social and open-w
 
 ### `04 / TECHNICAL STACK`
 
-- **AI, ML & LLMs**: `Python` · `PyTorch` · `LightGBM` · `ONNX Runtime` · `RAG / Evals` · `MCP` · `Quantization (GGUF/int8)` · `Fine-Tuning`
-- **Backend & GPU Infra**: `FastAPI` · `Docker` · `GPU Orchestration` · `Redis` · `PostgreSQL` · `Cloudflare Pages` · `Windows CLI`
+- **AI, ML & LLMs**: `Python` · `PyTorch` · `LightGBM` · `ONNX Runtime` · `RAG / Evals` · `Context Engineering` · `Prompt Caching` · `MCP` · `Quantization (GGUF/int8)` · `Fine-Tuning`
+- **Backend & GPU Infra**: `FastAPI` · `Docker` · `GPU Orchestration` · `Hybrid Local/API Routing` · `Redis` · `PostgreSQL` · `Cloudflare Pages` · `Windows CLI`
 - **Edge & Signal**: `ESP32 / ESP32-S3` · `Raspberry Pi` · `MQTT` · `MATLAB` · `FFT / Wi-Fi CSI`
 - **Languages**: `Python` · `SQL` · `Java` · `C++` · `JavaScript` · `PowerShell`
 
