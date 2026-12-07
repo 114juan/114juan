@@ -11,7 +11,7 @@
   <line x1="1" y1="178" x2="899" y2="178" stroke="#E2DDD5" stroke-width="1" />
   <line x1="640" y1="34" x2="640" y2="178" stroke="#E2DDD5" stroke-width="1" />
 
-  <!-- Subtle Interior Column Hairlines (Cloudflare Schematic Rhythm) -->
+  <!-- Subtle Interior Column Hairlines -->
   <line x1="28" y1="34" x2="28" y2="178" stroke="#E2DDD5" stroke-width="0.75" stroke-dasharray="2 4" />
   <line x1="872" y1="34" x2="872" y2="178" stroke="#E2DDD5" stroke-width="0.75" stroke-dasharray="2 4" />
 
@@ -41,38 +41,86 @@
 
   <text x="58" y="150" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2">State inspection, pattern recognition, deterministic execution.</text>
 
-  <!-- Abstract 3x3 Modular State Matrix Schematic -->
-  <text x="733.0" y="46" text-anchor="middle" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">0</text>
-  <text x="772.0" y="46" text-anchor="middle" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">1</text>
-  <text x="811.0" y="46" text-anchor="middle" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">2</text>
-  <text x="706" y="72.0" text-anchor="end" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">A</text>
-  <text x="706" y="111.0" text-anchor="end" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">B</text>
-  <text x="706" y="150.0" text-anchor="end" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">C</text>
-  <line x1="733.0" y1="69.0" x2="811.0" y2="147.0" stroke="#E2DDD5" stroke-width="1" stroke-dasharray="2.5 2.5" />
-  <rect x="716" y="52" width="34" height="34" rx="2" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1" />
-  <rect x="721" y="57" width="5.5" height="5.5" rx="1" fill="#1D4ED8" />
-  <text x="745" y="80" text-anchor="end" fill="#18181B" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600">S1</text>
-  <rect x="755" y="52" width="34" height="34" rx="2" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1" />
-  <text x="784" y="80" text-anchor="end" fill="#A8A29E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="400">01</text>
-  <rect x="794" y="52" width="34" height="34" rx="2" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1" />
-  <rect x="799" y="57" width="5.5" height="5.5" rx="1" fill="#C8322B" />
-  <text x="823" y="80" text-anchor="end" fill="#18181B" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600">S2</text>
-  <rect x="716" y="91" width="34" height="34" rx="2" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1" />
-  <text x="745" y="119" text-anchor="end" fill="#A8A29E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="400">10</text>
-  <rect x="755" y="91" width="34" height="34" rx="2" fill="#FFF7F0" stroke="#F38020" stroke-width="1.2" />
-  <rect x="760" y="96" width="5.5" height="5.5" rx="1" fill="#F38020" />
-  <text x="784" y="119" text-anchor="end" fill="#D95D14" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600">ST</text>
-  <rect x="794" y="91" width="34" height="34" rx="2" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1" />
-  <rect x="799" y="96" width="5.5" height="5.5" rx="1" fill="#2E7D32" />
-  <text x="823" y="119" text-anchor="end" fill="#18181B" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600">S3</text>
-  <rect x="716" y="130" width="34" height="34" rx="2" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1" />
-  <rect x="721" y="135" width="5.5" height="5.5" rx="1" fill="#B45309" />
-  <text x="745" y="158" text-anchor="end" fill="#18181B" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600">S5</text>
-  <rect x="755" y="130" width="34" height="34" rx="2" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1" />
-  <text x="784" y="158" text-anchor="end" fill="#A8A29E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="400">21</text>
-  <rect x="794" y="130" width="34" height="34" rx="2" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1" />
-  <rect x="799" y="135" width="5.5" height="5.5" rx="1" fill="#18181B" />
-  <text x="823" y="158" text-anchor="end" fill="#18181B" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600">S6</text>
+  <!-- Architectural Blueprint Megaminx (Regular Dodecahedron Wireframe) -->
+  <text x="652" y="48" fill="#A8A29E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" letter-spacing="0.7">FIG 01 / F12</text>
+  <text x="862" y="170" text-anchor="end" fill="#A8A29E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" letter-spacing="0.6">V20 · E30 · P12</text>
+  <circle cx="770.0" cy="106.0" r="64.0" fill="none" stroke="#E2DDD5" stroke-width="0.8" stroke-dasharray="2.5 3.5" />
+  <line x1="700.0" y1="106.0" x2="840.0" y2="106.0" stroke="#E2DDD5" stroke-width="0.65" />
+  <line x1="770.0" y1="37.0" x2="770.0" y2="175.0" stroke="#E2DDD5" stroke-width="0.65" />
+  <line x1="765.07" y1="125.34" x2="797.06" y2="118.89" stroke="#DFD9CF" stroke-width="0.7" stroke-dasharray="2 2.5" />
+  <line x1="765.07" y1="125.34" x2="752.92" y2="148.55" stroke="#DFD9CF" stroke-width="0.7" stroke-dasharray="2 2.5" />
+  <line x1="765.07" y1="125.34" x2="748.07" y2="97.29" stroke="#DFD9CF" stroke-width="0.7" stroke-dasharray="2 2.5" />
+  <line x1="769.22" y1="72.33" x2="748.07" y2="97.29" stroke="#DFD9CF" stroke-width="0.7" stroke-dasharray="2 2.5" />
+  <line x1="769.22" y1="72.33" x2="759.71" y2="54.71" stroke="#DFD9CF" stroke-width="0.7" stroke-dasharray="2 2.5" />
+  <line x1="769.22" y1="72.33" x2="800.27" y2="85.71" stroke="#DFD9CF" stroke-width="0.7" stroke-dasharray="2 2.5" />
+  <line x1="809.43" y1="137.89" x2="797.06" y2="118.89" stroke="#DFD9CF" stroke-width="0.7" stroke-dasharray="2 2.5" />
+  <line x1="815.64" y1="78.61" x2="800.27" y2="85.71" stroke="#DFD9CF" stroke-width="0.7" stroke-dasharray="2 2.5" />
+  <line x1="797.06" y1="118.89" x2="800.27" y2="85.71" stroke="#DFD9CF" stroke-width="0.7" stroke-dasharray="2 2.5" />
+  <line x1="748.07" y1="97.29" x2="722.86" y2="99.40" stroke="#DFD9CF" stroke-width="0.7" stroke-dasharray="2 2.5" />
+  <polygon points="752.92,148.55 780.52,158.44 770.99,148.94 732.16,131.37 724.78,133.14" fill="#FFFFFF" fill-opacity="0.86" stroke="none" />
+  <line x1="745.10" y1="144.26" x2="777.98" y2="155.91" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <line x1="772.08" y1="155.41" x2="759.64" y2="143.81" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <line x1="773.99" y1="151.93" x2="729.83" y2="131.93" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <line x1="743.33" y1="136.42" x2="733.29" y2="137.80" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <line x1="726.74" y1="132.67" x2="760.50" y2="151.26" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <circle cx="752.19" cy="144.28" r="1.7" fill="#1D4ED8" fill-opacity="0.82" />
+  <polygon points="752.92,148.55 780.52,158.44 770.99,148.94 732.16,131.37 724.78,133.14" fill="none" stroke="#6B655E" stroke-width="0.95" stroke-linejoin="round" />
+  <polygon points="728.16,72.17 722.86,99.40 724.78,133.14 732.16,131.37 734.67,89.18" fill="#FFFFFF" fill-opacity="0.86" stroke="none" />
+  <line x1="729.90" y1="76.72" x2="723.40" y2="108.85" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <line x1="724.31" y1="91.96" x2="726.74" y2="132.67" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <line x1="724.21" y1="123.01" x2="732.87" y2="119.34" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <line x1="729.83" y1="131.93" x2="732.63" y2="83.84" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <line x1="733.93" y1="101.62" x2="726.53" y2="80.54" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <circle cx="728.21" cy="105.04" r="1.7" fill="#C8322B" fill-opacity="0.82" />
+  <polygon points="728.16,72.17 722.86,99.40 724.78,133.14 732.16,131.37 734.67,89.18" fill="none" stroke="#6B655E" stroke-width="0.95" stroke-linejoin="round" />
+  <polygon points="809.43,137.89 822.64,113.37 799.56,117.74 770.99,148.94 780.52,158.44" fill="#FFFFFF" fill-opacity="0.86" stroke="none" />
+  <line x1="801.29" y1="143.68" x2="816.43" y2="114.55" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <line x1="818.57" y1="120.92" x2="791.09" y2="126.99" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <line x1="806.76" y1="116.38" x2="773.99" y2="151.93" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <line x1="779.09" y1="140.09" x2="789.15" y2="152.31" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <line x1="777.98" y1="155.91" x2="813.03" y2="131.20" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <circle cx="797.01" cy="135.70" r="1.7" fill="#2E7D32" fill-opacity="0.82" />
+  <polygon points="809.43,137.89 822.64,113.37 799.56,117.74 770.99,148.94 780.52,158.44" fill="none" stroke="#6B655E" stroke-width="0.95" stroke-linejoin="round" />
+  <polygon points="789.51,57.39 759.71,54.71 728.16,72.17 734.67,89.18 776.75,79.55" fill="#FFFFFF" fill-opacity="0.86" stroke="none" />
+  <line x1="786.07" y1="63.37" x2="750.83" y2="59.63" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <line x1="767.87" y1="55.45" x2="729.90" y2="76.72" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <line x1="737.58" y1="66.96" x2="746.65" y2="86.44" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <line x1="732.63" y1="83.84" x2="780.72" y2="72.66" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <line x1="764.31" y1="82.39" x2="780.37" y2="56.57" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <circle cx="757.52" cy="69.91" r="1.7" fill="#B45309" fill-opacity="0.82" />
+  <polygon points="789.51,57.39 759.71,54.71 728.16,72.17 734.67,89.18 776.75,79.55" fill="none" stroke="#6B655E" stroke-width="0.95" stroke-linejoin="round" />
+  <polygon points="822.64,113.37 815.64,78.61 789.51,57.39 776.75,79.55 799.56,117.74" fill="#FFFFFF" fill-opacity="0.86" stroke="none" />
+  <line x1="816.43" y1="114.55" x2="808.40" y2="72.73" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <line x1="817.59" y1="88.32" x2="786.07" y2="63.37" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <line x1="797.44" y1="63.83" x2="783.40" y2="90.69" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <line x1="780.72" y1="72.66" x2="806.76" y2="116.38" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <line x1="792.98" y1="106.73" x2="820.53" y2="102.91" stroke="#CFC9BE" stroke-opacity="0.85" stroke-width="0.6" />
+  <circle cx="801.56" cy="88.93" r="1.7" fill="#18181B" fill-opacity="0.82" />
+  <polygon points="822.64,113.37 815.64,78.61 789.51,57.39 776.75,79.55 799.56,117.74" fill="none" stroke="#6B655E" stroke-width="0.95" stroke-linejoin="round" />
+  <polygon points="770.99,148.94 799.56,117.74 776.75,79.55 734.67,89.18 732.16,131.37" fill="#F38020" fill-opacity="0.09" stroke="none" />
+  <line x1="759.64" y1="143.81" x2="792.98" y2="106.73" stroke="#F38020" stroke-opacity="0.52" stroke-width="0.7" />
+  <line x1="791.09" y1="126.99" x2="764.31" y2="82.39" stroke="#F38020" stroke-opacity="0.52" stroke-width="0.7" />
+  <line x1="783.40" y1="90.69" x2="733.93" y2="101.62" stroke="#F38020" stroke-opacity="0.52" stroke-width="0.7" />
+  <line x1="746.65" y1="86.44" x2="743.33" y2="136.42" stroke="#F38020" stroke-opacity="0.52" stroke-width="0.7" />
+  <line x1="732.87" y1="119.34" x2="779.09" y2="140.09" stroke="#F38020" stroke-opacity="0.52" stroke-width="0.7" />
+  <polygon points="784.55,116.10 770.95,93.44 745.81,99.00 744.13,124.39 767.61,134.94" fill="#F38020" fill-opacity="0.16" stroke="#F38020" stroke-opacity="0.72" stroke-width="0.75" />
+  <circle cx="762.49" cy="113.70" r="2.1" fill="#F38020" />
+  <polygon points="770.99,148.94 799.56,117.74 776.75,79.55 734.67,89.18 732.16,131.37" fill="none" stroke="#F38020" stroke-width="1.25" stroke-linejoin="round" />
+  <circle cx="724.78" cy="133.14" r="1.25" fill="#FFFFFF" stroke="#57534E" stroke-width="0.8" />
+  <circle cx="728.16" cy="72.17" r="1.25" fill="#FFFFFF" stroke="#57534E" stroke-width="0.8" />
+  <circle cx="809.43" cy="137.89" r="1.25" fill="#FFFFFF" stroke="#57534E" stroke-width="0.8" />
+  <circle cx="770.99" cy="148.94" r="1.25" fill="#FFFFFF" stroke="#57534E" stroke-width="0.8" />
+  <circle cx="815.64" cy="78.61" r="1.25" fill="#FFFFFF" stroke="#57534E" stroke-width="0.8" />
+  <circle cx="776.75" cy="79.55" r="1.25" fill="#FFFFFF" stroke="#57534E" stroke-width="0.8" />
+  <circle cx="752.92" cy="148.55" r="1.25" fill="#FFFFFF" stroke="#57534E" stroke-width="0.8" />
+  <circle cx="732.16" cy="131.37" r="1.25" fill="#FFFFFF" stroke="#57534E" stroke-width="0.8" />
+  <circle cx="759.71" cy="54.71" r="1.25" fill="#FFFFFF" stroke="#57534E" stroke-width="0.8" />
+  <circle cx="722.86" cy="99.40" r="1.25" fill="#FFFFFF" stroke="#57534E" stroke-width="0.8" />
+  <circle cx="780.52" cy="158.44" r="1.25" fill="#FFFFFF" stroke="#57534E" stroke-width="0.8" />
+  <circle cx="822.64" cy="113.37" r="1.25" fill="#FFFFFF" stroke="#57534E" stroke-width="0.8" />
+  <circle cx="734.67" cy="89.18" r="1.25" fill="#FFFFFF" stroke="#57534E" stroke-width="0.8" />
+  <circle cx="789.51" cy="57.39" r="1.25" fill="#FFFFFF" stroke="#57534E" stroke-width="0.8" />
+  <circle cx="799.56" cy="117.74" r="1.25" fill="#FFFFFF" stroke="#57534E" stroke-width="0.8" />
 
   <!-- Bottom Index Bar -->
   <g transform="translate(28, 191.5)">
@@ -83,6 +131,6 @@
     <rect x="40" y="0" width="6" height="6" rx="1" fill="#B45309" />
     <rect x="50" y="0" width="6" height="6" rx="1" fill="#18181B" />
   </g>
-  <text x="96" y="198" fill="#57534E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" letter-spacing="0.7">RAG · FDE · DATA/ML · EDGE/SIGNAL AI · LOCAL LLMS · RESEARCH</text>
-  <text x="872" y="198" text-anchor="end" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" letter-spacing="0.7">MODULAR STATE / 3×3</text>
+  <text x="96" y="198" fill="#57534E" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" letter-spacing="0.7">RAG · FDE · GPU INFRA · DATA/ML · SIGNAL AI · RESEARCH</text>
+  <text x="872" y="198" text-anchor="end" fill="#78716C" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" letter-spacing="0.7">DODECAHEDRAL STATE / 12F</text>
 </svg>

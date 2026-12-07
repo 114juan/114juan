@@ -13,7 +13,7 @@
 
 Forward Deployed AI Engineer and co-founder at **Bentho**, and final-year **Data & AI Engineering** student at Universidad Santo Tomás Tunja (4.792/5.0 GPA, 100% scholarship, Premio Excelencia Tomasina 2025).
 
-I take ambiguous AI workflows from scoping to production: multi-tenant RAG pipelines, WhatsApp/Kommo CRM salesbots, automated evaluation harnesses, MCP servers, Windows/CLI developer tooling, and edge/signal AI hardware prototypes. Speedcubing shaped how I approach engineering problems — inspect the current state, isolate repeating patterns, and execute clean modular transitions.
+I take ambiguous AI workflows from scoping to production: multi-tenant RAG pipelines, WhatsApp/Kommo CRM salesbots, automated evaluation harnesses, MCP servers, on-prem GPU orchestration (local inference, quantization, and fine-tuning), Windows/CLI developer tooling, and edge/signal AI hardware prototypes. Years of speedcubing — from 3×3 to Megaminx — shaped how I work: inspect the state, isolate repeating structure, and execute clean modular transitions.
 
 ---
 
@@ -21,12 +21,12 @@ I take ambiguous AI workflows from scoping to production: multi-tenant RAG pipel
 
 | Index | Domain | Focus |
 | :--- | :--- | :--- |
-| `S1` | **AI Agents & RAG** | Multi-tenant RAG, citation-verified extraction, evaluation harnesses, MCP servers, WhatsApp & Kommo CRM bots |
+| `S1` | **AI Agents & RAG** | Multi-tenant RAG, citation-verified extraction, evidence-grounded fact-checking, eval harnesses, MCP servers, WhatsApp & Kommo CRM bots |
 | `S2` | **Forward Deployed Engineering** | Leading delivery and deploying client AI workflows into production at **Bentho** |
-| `S3` | **Data & ML Pipelines** | LightGBM forecasting (**Proyecto Everwood**), structured invoice OCR, SQL/ETL workflows |
+| `S3` | **Data & ML Pipelines** | Sales-optimization ML & LightGBM forecasting (**Proyecto Everwood**, 16-student team lead), NLP data pipelines (**MindTrack**), structured invoice OCR |
 | `S4` | **Edge & Signal AI** | Wi-Fi CSI 3D tomography on 4× ESP32-S3 + Raspberry Pi (**Proyecto Tri**), YOLOv8/DeepFace PTZ, FFT vibration telemetry |
-| `S5` | **Local LLMs & DevTools** | Offline quantized Gemma 4 tutoring (**SEEDIA**), PyTorch-free ONNX STT, native Windows AI CLI tooling (`headroom-windows-c`), FastAPI, Docker, Redis |
-| `S6` | **Research & Leadership** | Research Leader @ **SYNTHESIS**, Researcher @ **SEEDIA**, **Hospital San Rafael × Living Labs** applied AI collaboration |
+| `S5` | **GPU Infra, Local LLMs & DevTools** | Multi-GPU synchronization for local inference, GGUF/FP16/int8 quantization & fine-tuning (**Bentho** & **Hospital San Rafael × Living Labs**), offline Gemma 4 (**SEEDIA**), ONNX STT, native Windows AI CLI tooling (`headroom-windows-c`) |
+| `S6` | **Research & Leadership** | Summer Research Fellow @ **Tecnológico de Monterrey (Programa Delfín)**, Research Leader @ **SYNTHESIS**, Researcher @ **SEEDIA** |
 
 ---
 
@@ -46,20 +46,21 @@ I take ambiguous AI workflows from scoping to production: multi-tenant RAG pipel
 
 ---
 
-### `03 / PRODUCTION, RESEARCH & HONORS`
+### `03 / PRODUCTION, RESEARCH & LEADERSHIP`
 
-- **Bentho — Co-founder & Forward Deployed AI Engineer**: Leading engineering execution and deploying multi-tenant RAG platforms, WhatsApp/Kommo CRM salesbots, eval suites, and MCP servers for business clients.
-- **SYNTHESIS — Research Leader**: Directing **Proyecto Tri** (Wi-Fi CSI 3D tomography with 4× ESP32-S3 nodes, Raspberry Pi orchestration, and CavityVoxel-Former).
-- **SEEDIA — Researcher**: Building an offline quantized **Gemma 4** mobile tutoring application for rural schools without reliable connectivity.
-- **Applied ML & Healthcare**: Developed a Microsoft **LightGBM** optimal messaging-window model (**Proyecto Everwood**) and collaborated on applied AI workflows with **Hospital San Rafael × Living Labs**.
-- **Distinctions**: **Premio Excelencia Tomasina 2025** (4.792/5.0 GPA, 100% scholarship), **2nd Place** Data Cleaning Hackathon, **6th Place** Programming Hackathon.
+- **Bentho — Co-founder & Forward Deployed AI Engineer**: Leading engineering execution and deploying multi-tenant RAG platforms, WhatsApp/Kommo CRM salesbots, eval suites, MCP servers, and on-prem GPU inference/quantization infrastructure for business clients.
+- **Programa Delfín — Tecnológico de Monterrey (Summer 2026)**: 31st Research Summer Fellow building the **`MindTrack Data Pipeline`**, an NLP and mental-health data engineering pipeline.
+- **Proyecto Everwood — Technical Lead**: Led a **16-student engineering team** covering data cleaning and ML modeling for sales optimization; personally built and delivered the final **Microsoft LightGBM** optimal messaging-window model.
+- **Hospital San Rafael × Living Labs — AI Hardware & GPU Infrastructure**: Built and managed multi-GPU synchronization workflows for local LLM inference, model quantization (`GGUF`/`FP16`/`int8`), and fine-tuning workloads in healthcare.
+- **SYNTHESIS (Research Leader) & SEEDIA (Researcher)**: Directing **Proyecto Tri** (Wi-Fi CSI 3D tomography on 4× ESP32-S3 + Raspberry Pi + CavityVoxel-Former) and developing an offline quantized **Gemma 4** tutoring app for rural schools.
+- **Distinctions & Community**: **Premio Excelencia Tomasina 2025** (4.792/5.0 GPA, 100% scholarship), **2nd Place** Data Cleaning Hackathon, **6th Place** Programming Hackathon, **PlatziConf Bogotá** (Aug 2026), and AI Safety university speaker (Nov 2026).
 
 ---
 
 ### `04 / TECHNICAL STACK`
 
-- **AI & ML**: `Python` · `PyTorch` · `LightGBM` · `ONNX Runtime` · `RAG / Evals` · `MCP`
-- **Backend & Systems**: `FastAPI` · `Docker` · `Redis` · `PostgreSQL` · `Cloudflare Pages` · `Windows CLI`
+- **AI, ML & LLMs**: `Python` · `PyTorch` · `LightGBM` · `ONNX Runtime` · `RAG / Evals` · `MCP` · `Quantization (GGUF/int8)` · `Fine-Tuning`
+- **Backend & GPU Infra**: `FastAPI` · `Docker` · `GPU Orchestration` · `Redis` · `PostgreSQL` · `Cloudflare Pages` · `Windows CLI`
 - **Edge & Signal**: `ESP32 / ESP32-S3` · `Raspberry Pi` · `MQTT` · `MATLAB` · `FFT / Wi-Fi CSI`
 - **Languages**: `Python` · `SQL` · `Java` · `C++` · `JavaScript` · `PowerShell`
 
