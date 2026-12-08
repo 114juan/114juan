@@ -15,7 +15,7 @@ Forward Deployed AI Engineer & Co-founder at [**Bentho**](https://bentho.ai) (`J
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://bentho.ai"><img src="./assets/cards/bentho.svg" alt="Bentho RAG-to-Video and Cache Router" width="100%" /></a><br />
+      <a href="https://bentho.ai"><img src="./assets/cards/bentho-v2.svg" alt="Bentho AI Assistants, CRM Workflows and Content Studio" width="100%" /></a><br />
       <strong><a href="https://bentho.ai">Bentho</a></strong> (<code>Jun 2026 – Present</code>) — Multi-tenant RAG, self-hosted GPU RAG-to-video, prompt caching, hybrid local/API routing &amp; RSI UIs.
     </td>
     <td width="50%" valign="top">
