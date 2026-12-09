@@ -59,4 +59,6 @@ Co-founder & Forward Deployed AI Engineer at [**Bentho**](https://bentho.ai) (`J
 
 **Recognition:** Premio Excelencia Tomasina (2025 & 2026) · 2nd Data Cleaning & 6th Programming Hackathons · PlatziConf Bogotá (`Aug 2026`) · AI Safety Talk (`Nov 2026`)
 
+**Languages:** Spanish (native) · English (B2)
+
 **Contact:** FDE / Applied AI roles or 5-day sprints: [LinkedIn](https://www.linkedin.com/in/juandavidquijano) · [`juandavidquijanobustos@gmail.com`](mailto:juandavidquijanobustos@gmail.com)
