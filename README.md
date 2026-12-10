@@ -16,7 +16,7 @@ Co-founder & Forward Deployed AI Engineer at [**Bentho**](https://bentho.ai) (`J
   <tr>
     <td width="50%" valign="top">
       <a href="https://bentho.ai"><img src="./assets/cards/bentho-v2.svg" alt="Bentho AI Assistants, CRM Workflows and Content Studio" width="100%" /></a><br />
-      <strong><a href="https://bentho.ai">Bentho</a></strong> (<code>Jun 2026 – Present</code>): Multi-tenant RAG, WhatsApp/CRM agents, local-GPU RAG-to-video, prompt caching, and RSI UIs.
+      <strong><a href="https://bentho.ai">Bentho</a></strong> (<code>Jun 2026 – Present</code>): Multi-tenant RAG, WhatsApp/CRM agents, agents on LangGraph and Deep Agents, local-GPU RAG-to-video, prompt caching, and RSI UIs.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/114juan/headroom-windows-c"><img src="./assets/cards/headroom.png" alt="headroom-windows-c Paper dashboard" width="100%" /></a><br />
@@ -55,7 +55,7 @@ Co-founder & Forward Deployed AI Engineer at [**Bentho**](https://bentho.ai) (`J
   </tr>
 </table>
 
-**Stack:** `Python` · `PyTorch` · `LightGBM` · `ONNX` · `FastAPI` · `Docker` · `Local GPUs (GGUF/int8)` · `Context Engineering` · `Prompt Caching` · `MCP` · `Redis` · `PostgreSQL` · `ESP32`
+**Stack:** `Python` · `TypeScript` · `LangGraph` · `LangChain` · `Deep Agents` · `PyTorch` · `LightGBM` · `ONNX` · `FastAPI` · `Docker` · `Local GPUs (GGUF/int8)` · `Context Engineering` · `Prompt Caching` · `MCP` · `AI Tracing` · `Webhooks` · `Redis` · `PostgreSQL` · `ESP32`
 
 **Recognition:** Premio Excelencia Tomasina (2025 & 2026) · 2nd Data Cleaning & 6th Programming Hackathons · PlatziConf Bogotá (`Aug 2026`) · AI Safety Talk (`Nov 2026`)
 
